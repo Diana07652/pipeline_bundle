@@ -1,0 +1,10 @@
+resources:
+  jobs:
+    sample_job:
+      name: sample_job
+      tasks:
+        - task_key: hello_notebook
+          notebook_task:
+            notebook_path: "../New Notebook 2026-12-30 12:27:02.ipynb"
+      queue:
+        enabled: true
